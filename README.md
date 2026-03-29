@@ -12,8 +12,8 @@ Custom and modified [Cursor](https://cursor.com) agent skills for use with the [
 
 **Modified from superpowers:**
 
-- **brainstorming** — Simplified flow with spec-writing integration. Removed visual companion and spec review loop.
-- **writing-plans** — Added spec input support, simplified execution options. Removed plan review loop and scope check.
+- **brainstorming** — Spec-writing integration, scope decomposition, design-for-isolation guidance, and opt-in visual companion.
+- **writing-plans** — Spec input support, scope check, file structure mapping, full no-placeholders enforcement, and plan self-review.
 
 ## Prerequisites
 
